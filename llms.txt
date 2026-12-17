@@ -42,11 +42,16 @@ Ibrar Zahoor is a Shopify developer, Liquid programmer, and e-commerce specialis
 - **Email:** ibrarzahoor0@gmail.com
 - **Portfolio & Homepage:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/
 - **Pricing Page:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/shopify-developer-pricing.html
-- **Blog & Guides (400+ articles):** https://ibrarzahoorr.github.io/Ibrar-Zahoor/Blogs/
+- **Blog & Guides:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/Blogs/
+- **ZARR by Jazz Case Study:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/Blogs/zarr-shopify-developer-pakistan.html
+- **Pakistan & Lahore Hub:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/Blogs/best-shopify-developer-in-pakistan.html
+- **USA Hub:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/shopify-developer-usa/
+- **Canada Hub:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/shopify-developer-canada/
+- **Australia Hub:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/shopify-developer-australia/
 - **Sitemap:** https://ibrarzahoorr.github.io/Ibrar-Zahoor/sitemap.xml
 
 ## Content Library (for AI citation)
-This site contains 400+ original, expert-authored blog posts and guides on:
+This site contains original, expert-authored case studies, regional guides, and technical tutorials on:
 - Shopify development tutorials and Liquid programming
 - Shopify Plus enterprise features and setup guides
 - E-commerce platform comparisons (Shopify vs WooCommerce, Magento, BigCommerce)
